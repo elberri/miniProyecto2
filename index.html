@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MINI2</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script>
+      window.addEventListener("load", () => {
+        if (location.hash) {
+          history.replaceState(null, "", location.pathname + location.search);
+        }
+        window.scrollTo(0, 0);
+      });
+    </script>
+    <script type="module" src="./js/main.js"></script>
+  </head>
+  <body>
+    <!--barra-->
+    <header class="bg-[#0d1117] text-white relative z-50">
+      <nav
+        class="mx-auto max-w-6xl px-6 py-6 flex items-center justify-between"
+      >
+        <a href="#presentacion" class="flex items-center gap-2">
+          <img
+            src="./logos/lol3.jpeg"
+            alt="logo"
+            class="w-10 h-10 rounded-full object-cover"
+          />
+        </a>
+
+        <!-- Botón hamburguesa (solo se ve en mobile) -->
+        <button id="menuToggle" class="md:hidden text-white text-3xl cursor-pointer">
+          ☰
+        </button>
+
+        <!--Links (hidden en mobile, se muestra con JS) -->
+        <ul
+          id="menuLinks"
+          class="hidden md:flex items-center gap-10 text-xs tracking-widest opacity-80
+                 max-md:absolute max-md:top-20 max-md:left-0 max-md:w-full max-md:bg-[#0d1117]
+                 max-md:flex-col max-md:items-center max-md:gap-6 max-md:py-6 max-md:border-t max-md:border-white/10"
+        >
+          <li><a class="hover:opacity-100" href="#sobremi">SOBRE MI</a></li>
+          <li><a class="hover:opacity-100" href="#habilidades">HABILIDADES</a></li>
+          <li><a class="hover:opacity-100" href="#proyectos">PROYECTOS</a></li>
+          <li><a class="hover:opacity-100" href="./proyectos.html">VER PROYECTOS</a></li>
+        </ul>
+
+        <a
+          href="#contacto"
+          class="flex items-center gap-3 rounded-full border border-white/20 bg-white/5 px-4 py-2 text-xs tracking-widest hover:bg-white/10 transition"
+        >
+          CONTACTO
+          <span
+            class="grid place-items-center w-7 h-7 rounded-full bg-[#eaf9a6] text-[#0d1117] font-black"
+          >
+            🡭
+          </span>
+        </a>
+      </nav>
+    </header>
+
+    <!--HERO primera seccion-->
+    <section
+      id="presentacion"
+      class="relative text-white bg-gradient-to-b from-[#0a1124] to-[#2e4e8f] overflow-hidden"
+    >
+      <div class="mx-auto max-w-6xl px-6 pt-10 pb-28 relative">
+        <div
+          class="absolute left-1/2 top-36 -translate-x-1/2 w-105 h-105 rounded-full bg-[#eaf9a6]/20 blur-[110px]"
+        ></div>
+        <div class="text-center">
+          <h1 class="text-4xl md:text-5xl font-semibold leading-tight">
+            Soy <span class="text-[#eaf9a6] italic">Alexis Rodriguez</span>
+          </h1>
+          <div
+            class="mt-3 inline-block rounded-xl border border-white/15 bg-white/5 px-5 py-2"
+          >
+            <h2 class="text-3xl md:text-4xl font-semibold">
+              Desarrollador Full Stack
+            </h2>
+          </div>
+        </div>
+        <div class="mt-10 flex justify-center">
+          <img
+            src="./logos/lol.02"
+            alt="foto de Alexis Rodriguez"
+            class="relative z-10 w-72 md:w-80 drop-shadow-2xl"
+          />
+        </div>
+        <div class="mt-6 flex justify-center">
+          <a
+            href="#proyectos"
+            class="bg-[#eaf9a6] text-[#4f678c] rounded-full px-8 py-3 font-bold tracking-wide hover:scale-105 transition-transform"
+          >
+            MIS PROYECTOS
+          </a>
+        </div>
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4 lg:mt-0 lg:block">
+          <div
+            class="w-full lg:w-56 rounded-2xl bg-black/40 border border-white/10 p-4 backdrop-blur-md
+                   sm:rotate-0 lg:absolute lg:left-6 lg:top-[58%] lg:-rotate-6"
+          >
+            <p class="text-xs opacity-90">Reseña de un cliente de Argentina:</p>
+            <p class="mt-2 text-[11px] leading-relaxed text-white/85">
+              "Un desarrollador web de primer nivel. Eficiente, detallista y con gran sentido de la estética."
+            </p>
+          </div>
+          <div
+            class="w-full lg:w-64 rounded-2xl bg-black/40 border border-white/10 p-4 backdrop-blur-md
+                   sm:rotate-0 lg:absolute lg:right-6 lg:top-[58%] lg:rotate-6"
+          >
+            <p class="text-xs font-semibold opacity-90">EXPERIENCIA</p>
+            <div class="mt-3 space-y-3 text-[10px] tracking-widest">
+              <div>
+                <div class="flex justify-between opacity-85"><span>BACKEND</span><span>65%</span></div>
+                <div class="mt-1 h-1.5 w-full rounded-full bg-white/10">
+                  <div class="h-1.5 rounded-full bg-[#eaf9a6]" style="width:65%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between opacity-85"><span>CMS</span><span>88%</span></div>
+                <div class="mt-1 h-1.5 w-full rounded-full bg-white/10">
+                  <div class="h-1.5 rounded-full bg-[#eaf9a6]" style="width:88%"></div>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between opacity-85"><span>FRONTEND</span><span>92%</span></div>
+                <div class="mt-1 h-1.5 w-full rounded-full bg-white/10">
+                  <div class="h-1.5 rounded-full bg-[#eaf9a6]" style="width:92%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Seccion quien soy-->
+    <section id="sobremi" class="bg-[#0D1117] py-32">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <h4 class="text-[#eaf9a6] text-4xl md:text-5xl tracking-widest mb-8">
+          QUIÉN SOY YO?
+        </h4>
+        <div class="space-y-6 text-white/90 leading-relaxed text-lg">
+          <p>
+            Soy un estudiante de desarrollo web en Funval enfocado en crear
+            sitios modernos y responsivos utilizando HTML, CSS y Tailwind CSS.
+            Actualmente estoy aprendiendo a construir layouts limpios con
+            Flexbox y Grid, y a trabajar con herramientas como Git, GitHub, Vite
+            y Versel.
+          </p>
+          <p>
+            La programación me motiva a mejorar cada día y a resolver problemas
+            desde la lógica. En mi tiempo libre sigo practicando y
+            perfeccionando mis habilidades como desarrollador front-end.
+          </p>
+        </div>
+        <a
+          href="./proyectos.html"
+          class="mt-12 inline-block bg-[#eaf9a6] text-[#4f678c] rounded-full px-8 py-3 font-bold tracking-wide hover:scale-105 transition-transform"
+        >
+          MOSTRAR MIS PROYECTOS
+        </a>
+      </div>
+    </section>
+
+    <!--seccion habilidades -->
+    <section id="habilidades" class="bg-[#0D1117] py-16">
+      <div class="max-w-5xl mx-auto px-6">
+        <h5 class="text-[#eaf9a6] text-4xl text-center mb-10 tracking-widest">
+          MIS HABILIDADES
+        </h5>
+        <div id="contenedorHabilidades" class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+        </div>
+        <div id="contenedorAdicionales" class="mt-10">
+        </div>
+      </div>
+    </section>
+
+    <!--Seccion mis proyectos-->
+    <section id="proyectos" class="bg-[#0D1117] py-24">
+      <div
+        class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center"
+      >
+        <div class="text-center lg:text-left">
+          <h2
+            class="text-white text-4xl md:text-5xl font-semibold tracking-wide leading-tight"
+          >
+            LAS OBRAS<br />
+            MAS CERCANAS<br />
+            A MI CORAZON
+          </h2>
+          <a
+            href="./proyectos.html"
+            class="mt-10 inline-block bg-[#eaf9a6] text-[#4f678c] rounded-full px-10 py-3 font-bold tracking-wide hover:scale-105 transition-transform"
+          >
+            MOSTRAR MIS PROYECTOS
+          </a>
+        </div>
+        <div class="flex justify-center lg:justify-end gap-6">
+          <article
+            class="relative w-56 h-80 rounded-3xl overflow-hidden bg-black/40 border border-white/5 hover:scale-105 transition-transform duration-300"
+          >
+            <img
+              class="w-full h-full object-cover opacity-90"
+              src="./logos/proy1.jpeg"
+              alt="Proyecto 1"
+            />
+            <div class="absolute inset-x-0 bottom-0 p-4">
+              <p class="text-white text-lg font-semibold leading-tight">
+                Templos <br />
+                de Argentina
+              </p>
+            </div>
+          </article>
+          <article
+            class="w-24 h-80 rounded-3xl overflow-hidden bg-black/40 border border-white/5 hover:scale-105 transition-transform duration-300"
+          >
+            <img
+              class="w-full h-full object-cover opacity-90"
+              src="./logos/proyect2.jpeg"
+              alt="Proyecto 2"
+            />
+          </article>
+          <article
+            class="w-24 h-80 rounded-3xl overflow-hidden bg-black/40 border border-white/5 hover:scale-105 transition-transform duration-300"
+          >
+            <img
+              class="w-full h-full object-cover opacity-90"
+              src="./logos/proyect3.jpeg"
+              alt="Proyecto 3"
+            />
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--ultima seccion contacto-->
+    <section id="contacto" class="bg-[#0D1117] py-24">
+      <div class="max-w-4xl mx-auto px-6">
+        <div class="bg-white rounded-3xl shadow-xl px-8 py-12 md:px-14">
+          <h2
+            class="text-4xl md:text-5xl font-extrabold text-center tracking-wide text-[#1a1a1a] mb-10"
+          >
+            HABLEMOS DE TU PROYECTO
+          </h2>
+          <form id="formContacto" class="space-y-6">
+            <input
+              type="text"
+              name="name"
+              id="campoNombre"
+              placeholder="TU NOMBRE"
+              class="w-full bg-gray-200/90 rounded-2xl px-6 py-4 outline-none focus:ring-2 focus:ring-[#eaf9a6]"
+            />
+            <input
+              type="email"
+              name="email"
+              id="campoEmail"
+              placeholder="CORREO ELECTRONICO"
+              class="w-full bg-gray-200/90 rounded-2xl px-6 py-4 outline-none focus:ring-2 focus:ring-[#eaf9a6]"
+            />
+            <textarea
+              name="message"
+              id="campoMensaje"
+              placeholder="DEJA TU MENSAJE AQUI"
+              class="w-full bg-gray-200/90 rounded-2xl px-6 py-4 min-h-40 outline-none focus:ring-2 focus:ring-[#eaf9a6]"
+            ></textarea>
+            <button
+              type="submit"
+              class="w-full mt-2 bg-[#eaf9a6] text-[#4f678c] rounded-full py-4 font-bold tracking-wide hover:scale-[1.02] transition-transform"
+            >
+              ENVIAR MENSAJE
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
